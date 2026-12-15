@@ -4,3 +4,53 @@
 @media(max-width:800px){header{height:76px;padding:0 5%}.brand{font-size:27px}.brand small{font-size:9px;letter-spacing:4.7px}.menu-toggle{display:flex;align-items:center;gap:10px;font:11px Arial;letter-spacing:2px;background:none;border:1px solid #6b3b24;padding:10px}.menu-toggle span{font-size:20px}nav{display:none;position:absolute;top:76px;left:0;width:100%;height:auto;background:#0b0705fa;padding:22px 6%;flex-direction:column;align-items:stretch;gap:0;border-bottom:1px solid #70341c}nav.open{display:flex}nav a{font-size:14px;padding:12px}.hero{margin-top:76px;height:860px;min-height:0}.hero-copy{margin:0;width:100%;padding:37px 20px 0}.hero-art{background-size:auto 740px;background-repeat:no-repeat;background-position:40% 130px;opacity:.85}.hero-copy:before{content:'';position:absolute;inset:0 0 -35px;background:linear-gradient(#080605 0%,#080605e8 65%,transparent);z-index:-1}.hero-copy .eyebrow{font-size:9px;letter-spacing:2.5px}h1{font-size:clamp(65px,12vw,98px);letter-spacing:-4px}h1 span{font-size:clamp(39px,8vw,60px);letter-spacing:-2px;margin-bottom:15px}.hero .script{font-size:37px}.influences{font-size:20px;margin-top:5px;margin-bottom:22px}.influences b{padding:0 4px}.primary{min-width:0;font-size:15px;padding:12px 24px}.hero .primary{min-width:290px}.hero .secondary{margin-top:14px}.scroll-hint{bottom:15px;white-space:nowrap}.intro-grid{grid-template-columns:1fr;padding-block:10px 40px}.intro-grid article,.intro-grid article:first-child,.intro-grid article:last-child{padding:27px 0;border-right:0;border-bottom:1px solid #643020}.intro-grid article:last-child{border-bottom:0;padding-bottom:0}.intro-grid article>.small{margin-top:5px}.intro-grid p:last-of-type{margin-bottom:13px}.intro-grid h2{font-size:27px}.fire-list{display:flex;flex-wrap:wrap;gap:15px;margin-bottom:13px;font-size:17px}.section{padding-block:65px}.story{grid-template-columns:1fr;gap:40px}.story-image{order:2}.story-image img{height:350px}.story h2{font-size:40px}.artist-grid{grid-template-columns:1fr;gap:18px}.artist{padding:23px}.artist-symbol{font-size:30px}.artist h3{font-size:29px;margin:7px 0}.artist p{margin-top:14px}.members{grid-template-columns:1fr 1fr;gap:0 20px}.members h3{font-size:23px}.members span{font-size:10px;letter-spacing:1.3px}.gallery-grid{grid-template-columns:1fr}.photo img{height:280px}.video-strip{align-items:flex-start;gap:24px;flex-direction:column}.video-strip h3{font-size:25px}.footer-top{grid-template-columns:1fr;gap:35px}.footer-bottom{flex-direction:column;gap:10px}.footer-top>div>a:not(.brand){overflow-wrap:anywhere}.section-heading{margin-bottom:30px}.booking{background-position:30% center}.booking-inner>.eyebrow{line-height:1.8}.wrap{width:88%}.reveal{transition-delay:0s!important}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.motion .reveal{opacity:1;transform:none}.hero-art{transform:none!important}}
 .brand svg.flame{width:43px;height:62px;flex-shrink:0;filter:drop-shadow(0 0 8px #9a2c1533)}@media(max-width:800px){.brand svg.flame{width:35px;height:52px}}
+
+/* Vector controls stay crisp and monochrome on every device. */
+.play-icon{width:24px;height:24px;flex-shrink:0;stroke:currentColor;stroke-width:1.2}
+.play-icon path{fill:currentColor;stroke:none}
+.video-trigger{display:inline-flex;align-items:center;justify-content:center;gap:12px}
+.menu-icon{width:22px;height:22px;stroke:currentColor;stroke-width:1.5}
+.mobile-scene{display:none}
+.fire-list li:before{content:'';display:inline-block;width:6px;height:6px;background:#c58b4b;transform:rotate(45deg);vertical-align:middle;margin-right:12px}
+@media(max-width:800px){
+  header{height:72px;padding-inline:6%}
+  header .brand{font-size:23px;gap:9px}
+  header .brand small{font-size:8px;letter-spacing:4px}
+  header .brand svg.flame{width:29px;height:44px}
+  .menu-toggle{border:0;min-height:44px;padding:8px 0 8px 12px;gap:10px;font-size:10px}
+  nav{top:72px;padding:20px 6% 25px}
+  .hero{margin-top:72px;height:auto;min-height:0;padding-bottom:58px;background:radial-gradient(ellipse at 50% 50%,#281208 0%,#080605 70%)}
+  .hero-art{display:none}
+  .hero-copy{padding:30px 0 0;width:100%;margin:0}
+  .hero-copy:before{display:none}
+  .hero-copy .eyebrow{font-size:9px;letter-spacing:2.6px;margin:0 20px 14px}
+  .hero h1{font-size:clamp(54px,13.8vw,95px);letter-spacing:-3px;padding-inline:16px;line-height:1.1}
+  .hero h1 span{font-size:clamp(32px,8.5vw,57px);letter-spacing:-1.5px;margin:2px 0 0;line-height:1.3}
+  .mobile-scene{display:block;position:relative;width:100%;height:330px;margin-top:8px;background-image:linear-gradient(180deg,#080605 0%,transparent 14%,transparent 65%,#080605 100%),url('assets/hero.png');background-size:100% 100%,auto 470px;background-position:center,left top;background-repeat:no-repeat}
+  .hero .script{font-size:clamp(29px,8vw,41px);position:relative;margin:-30px 15px 0;line-height:1.5}
+  .hero .script:after{width:110px;margin:4px auto 16px;height:2px}
+  .hero .influences{font-size:clamp(16px,4.2vw,22px);margin:0 12px 24px;letter-spacing:0}
+  .hero .influences b{padding-inline:3px}
+  .hero .primary,.hero .secondary{width:calc(100% - 64px);max-width:350px;min-width:0;min-height:48px;font-size:12px;letter-spacing:1px;padding:12px 14px;gap:12px}
+  .hero .primary{border-width:1px}
+  .hero .secondary{margin-top:12px;background:#0c0806;min-height:46px;color:#dac6a3;border-color:#88704d}
+  .hero .secondary .play-icon{width:21px;height:21px}
+  .hero .scroll-hint{position:relative;display:block;left:auto;bottom:auto;transform:none;margin:24px auto -25px;font-size:8px;letter-spacing:2px;color:#a38b6a}
+  .hero .scroll-hint span{font-size:22px;line-height:1.3;margin-top:5px}
+  .intro-grid{padding-top:0;border-top:1px solid #52301d}
+  .intro-grid article{padding-block:30px}
+  .video-strip .button{width:100%;font-size:12px;letter-spacing:.6px;padding-inline:15px}
+  .members h3{font-size:22px}
+  .photo img{height:auto;aspect-ratio:4/3}
+  .story-image img{height:auto;aspect-ratio:4/5}
+  .booking .primary{font-size:13px}
+}
+@media(min-width:480px) and (max-width:800px){
+  .mobile-scene{height:380px;background-size:100% 100%,auto 570px;background-position:center,20% top}
+}
+@media(max-width:360px){
+  header .brand{font-size:21px}
+  header .brand small{letter-spacing:3.4px}
+  .mobile-scene{height:300px;background-size:100% 100%,auto 430px}
+  .members{grid-template-columns:1fr}
+}
