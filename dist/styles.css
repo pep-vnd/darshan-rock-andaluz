@@ -185,3 +185,12 @@ html,body{overflow-x:clip}
   dialog{box-shadow:0 0 0 1px #a66c3b,0 0 0 5px #110c09,0 0 0 6px #6e4120}
 }
 @media(hover:none){.frame:hover .mat img{transform:none}.frame:hover i{top:auto;left:auto;right:auto;bottom:auto}.frame:hover .c1{top:-6px;left:-6px}.frame:hover .c2{top:-6px;right:-6px}.frame:hover .c3{bottom:-6px;left:-6px}.frame:hover .c4{bottom:-6px;right:-6px}}
+
+/* ===== PORTADA MÓVIL: imagen vertical con bordes fundidos ===== */
+@media(max-width:800px){
+  .mobile-scene{height:auto;aspect-ratio:900/960;background:url('assets/hero-mobile.jpg') center/100% 100% no-repeat;margin-top:0}
+  .mobile-scene:before{content:'';position:absolute;left:18.5%;top:17%;width:34vw;height:34vw;translate:-50% -50%;background:radial-gradient(circle,#ffb04a88,#ff6a1a2e 42%,transparent 70%);mix-blend-mode:screen;pointer-events:none;animation:flicker 3s ease-in-out infinite}
+  .hero .script{margin-top:-9vw}
+}
+@media(min-width:480px) and (max-width:800px){.mobile-scene{height:auto;background-size:100% 100%;background-position:center}}
+@media(max-width:360px){.mobile-scene{height:auto;background-size:100% 100%}}
