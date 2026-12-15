@@ -36,3 +36,9 @@ document.querySelectorAll('.video-trigger').forEach(b=>b.addEventListener('click
 dialog.querySelector('.prev').addEventListener('click',()=>show(cur-1));dialog.querySelector('.next').addEventListener('click',()=>show(cur+1));
 addEventListener('keydown',e=>{if(!dialog.open||dialog.dataset.mode!=='photo')return;if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1)});
 })();
+;(()=>{
+const sc=document.querySelector('.mobile-scene');if(!sc)return;
+['e1','e2'].forEach(c=>{const e=document.createElement('i');e.className='eye '+c;e.setAttribute('aria-hidden','true');if(c==='e2')e.style.animationDelay='.04s';sc.append(e)});
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+let q=false;addEventListener('scroll',()=>{if(q)return;q=true;requestAnimationFrame(()=>{sc.style.setProperty('--p',Math.min(scrollY,700));q=false})},{passive:true});
+})();

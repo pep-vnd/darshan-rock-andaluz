@@ -203,3 +203,22 @@ html,body{overflow-x:clip}
   .hero .script{margin-top:-15vw}
 }
 @media(min-width:561px) and (max-width:800px){.mobile-scene{-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}}
+
+/* ===== PORTADA MÓVIL v3: escena continua y con vida ===== */
+@media(max-width:800px){
+  .hero{background:#080605}
+  .hero h1,.hero .script,.hero .influences,.hero .primary,.hero .secondary,.hero .scroll-hint{position:relative;z-index:3}
+  .mobile-scene{position:relative;z-index:0;margin:-17vw auto 0;
+    background:linear-gradient(#080605 0,#080605d9 5%,transparent 21%,transparent 78%,#080605 99%),url('assets/hero-mobile.jpg?v=2') center top/100% 100% no-repeat;
+    transform:translateY(calc(var(--p,0)*.1px));will-change:transform;animation:sceneIn 2.6s cubic-bezier(.16,1,.3,1) both}
+  /* focos del escenario que parpadean */
+  .mobile-scene:after{content:'';position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;animation:flicker 2.8s ease-in-out infinite;
+    background:radial-gradient(circle min(9vw,50px) at 14.5% 62.4%,#ffb24ca6,#ff7a2a22 45%,transparent),radial-gradient(circle min(8vw,44px) at 23.8% 65%,#ffb24c88,#ff7a2a22 45%,transparent),radial-gradient(circle min(8vw,44px) at 73.8% 66%,#ffb24c88,#ff7a2a22 45%,transparent),radial-gradient(circle min(9vw,50px) at 86% 62.5%,#ffb24ca6,#ff7a2a22 45%,transparent)}
+  /* el gato parpadea */
+  .eye{position:absolute;width:8.5%;aspect-ratio:2/1;translate:-50% -50%;border-radius:50%;background:radial-gradient(ellipse,#0a0705 58%,transparent 72%);opacity:0;pointer-events:none;animation:blink 6.5s infinite}
+  .eye.e1{left:40.3%;top:16.7%}.eye.e2{left:54.6%;top:17.3%}
+  .embers i:nth-child(n+13){display:block}
+  .hero h1{filter:drop-shadow(0 3px 0 #351708) drop-shadow(0 0 30px #c2561f77)}
+}
+@keyframes sceneIn{from{opacity:0;scale:1.12;filter:blur(10px)}to{opacity:1;scale:1;filter:none}}
+@keyframes blink{0%,92%,100%{opacity:0}94%,96%{opacity:1}}
